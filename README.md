@@ -1,5 +1,9 @@
 # Customer Churn Analysis
 
+## Explore the data
+
+Download [report.html](report.html) and open it in a browser. Filter by internet service to compare contract types. The snapshot includes 7,043 customers and 1,869 churned accounts. In DuckDB, run `.read retention.sql` from the repository root to check unique IDs, missing charges and churn by segment.
+
 ## Project Overview
 
 This project analyzes customer churn behavior using SQL and Power BI.
